@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile Practice</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 1.25rem;
+      background: #f0f5f4;
+      color: #182b28;
+      font-family: system-ui, sans-serif;
+      line-height: 1.5;
+    }
+
+    .profile-card {
+      width: 100%;
+      max-width: 26rem;
+      padding: clamp(2.5rem, 6vw, 2.5rem);
+      border: 1px solid #d9e5e2;
+      border-radius: 1rem;
+      background: #fff;
+      box-shadow: 0 12px 32px rgb(24 43 40 / 8%);
+      text-align: center;
+      overflow-wrap: anywhere;
+    }
+
+    h1 {
+      margin: 0 0 1.25rem;
+      color: #28675c;
+      font-size: 0.875rem;
+      font-weight: 600;
+    }
+
+    #profile-name {
+      margin: 0;
+      font-size: clamp(1.5rem, 5vw, 2rem);
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    #profile-username {
+      margin: 0.5rem 0 0;
+      color: #526663;
+      font-size: 1rem;
+    }
+
+    #profile-username:empty {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="profile-card">
+    <h1>Profile Practice</h1>
+    <button id="load-profile">Load Profile</button>
+    <p id="profile-name">Profile name</p>
+    <p id="profile-username"></p>
+  </main>
+  <script src="profile.js"></script>
+</body>
+</html>
